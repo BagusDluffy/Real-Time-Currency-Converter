@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real-Time Currency Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>Currency Converter</h1>
+      <button id="themeToggle" aria-label="Toggle theme">☀️</button>
+    </header>
+
+    <label>Amount</label>
+    <input id="amount" type="number" value="1" min="0" step="0.01" />
+
+    <label>From</label>
+    <select id="fromCurr"></select>
+
+    <label>To</label>
+    <select id="toCurr"></select>
+
+    <button id="swap">⇄ Swap</button>
+
+    <p id="result">-</p>
+    <small id="updateInfo"></small>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
